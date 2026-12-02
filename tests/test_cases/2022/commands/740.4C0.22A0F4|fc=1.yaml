@@ -26,6 +26,12 @@ test_cases:
     4C0210F035FF400863B
 - expected_values:
     W4XE_TP_RL: 34.5
+    W4XE_TT_RL: 13
+  response: |-
+    4C0100962A0F4008A3F
+    4C0211A0B5FF4008A3F
+- expected_values:
+    W4XE_TP_RL: 34.5
     W4XE_TT_RL: 14
   response: |-
     4C0100962A0F4008A40
@@ -36,12 +42,6 @@ test_cases:
   response: |-
     4C0100962A0F400903E
     4C02100915FF400903E
-- expected_values:
-    W4XE_TP_RL: 36
-    W4XE_TT_RL: 13
-  response: |-
-    4C0100962A0F400903F
-    4C02100915FF400903F
 - expected_values:
     W4XE_TP_RL: 37.5
     W4XE_TT_RL: 29
