@@ -1,8 +1,8 @@
 command_id: 7E1.7E9.2204FE
 test_cases:
 - expected_values:
-    W4XE_ATF_T: 59
-  response: 7E9066204FE373637
+    W4XE_ATF_T: 57.2
+  response: 7E9066204FE363637
 - expected_values:
     W4XE_ATF_T: 186.8
   response: 7E9066204FE7E807F
