@@ -66,3 +66,9 @@ test_cases:
   response: |-
     4C0100962A0F200B04C
     4C021160B5DF200B04C
+- expected_values:
+    W4XE_TP_FR: 45
+    W4XE_TT_FR: 34
+  response: |-
+    4C0100962A0F200B454
+    4C02100915DF200B454
