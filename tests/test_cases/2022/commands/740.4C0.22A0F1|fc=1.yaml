@@ -32,10 +32,10 @@ test_cases:
     4C02100915CF1008A40
 - expected_values:
     W4XE_TP_FL: 36
-    W4XE_TT_FL: 13
+    W4XE_TT_FL: 12
   response: |-
-    4C0100962A0F100903F
-    4C02100915CF100903F
+    4C0100962A0F100903E
+    4C02100915CF100903E
 - expected_values:
     W4XE_TP_FL: 38
     W4XE_TT_FL: 24
