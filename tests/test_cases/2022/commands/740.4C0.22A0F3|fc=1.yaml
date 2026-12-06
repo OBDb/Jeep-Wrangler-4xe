@@ -35,7 +35,7 @@ test_cases:
     W4XE_TT_RR: 13
   response: |-
     4C0100962A0F300903F
-    4C021180B5EF300903F
+    4C02100915EF300903F
 - expected_values:
     W4XE_TP_RR: 38
     W4XE_TT_RR: 23
