@@ -120,7 +120,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "011D"}, "freq": 5, "dbgfilter": { "from": 2023 },
   "signals": [
-    {"id": "W4XE_ECT", "path": "Engine", "fmt": { "len": 8, "max": 191, "min": -64, "add": -64, "unit": "celsius" }, "name": "Engine coolant temperature"}
+    {"id": "W4XE_ECT", "path": "Engine", "fmt": { "len": 8, "max": 191, "min": -64, "add": -64, "unit": "celsius" }, "name": "Engine coolant temperature", "suggestedMetric": "engineCoolantTemperature"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0127"}, "freq": 5, "dbgfilter": { "from": 2023 },
   "signals": [
@@ -264,7 +264,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "040F"}, "freq": 30, "dbgfilter": { "from": 2023 },
   "signals": [
-    {"id": "W4XE_FLI_7E0", "path": "Fuel", "fmt": { "len": 16, "max": 18637, "min": -18638, "mul": 711, "div": 1250, "sign": true, "unit": "liters" }, "name": "Fuel level"}
+    {"id": "W4XE_FLI_7E0", "path": "Fuel", "fmt": { "len": 16, "max": 18637, "min": -18638, "mul": 711, "div": 1250, "sign": true, "unit": "liters" }, "name": "Fuel level", "suggestedMetric": "fuelTankLevel"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "043B"}, "freq": 30, "dbgfilter": { "from": 2026 },
   "signals": [
@@ -380,7 +380,7 @@
   ]},
 { "hdr": "7E1", "rax": "7E9", "cmd": {"22": "5043"}, "freq": 5, "dbgfilter": { "years": [2023, 2024], "from": 2026 },
   "signals": [
-    {"id": "W4XE_ATF_T_7E1", "path": "Transmission", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Transmission fluid temperature"}
+    {"id": "W4XE_ATF_T_7E1", "path": "Transmission", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Transmission fluid temperature", "suggestedMetric": "transmissionFluidTemperature"}
   ]},
 { "hdr": "7E1", "rax": "7E9", "fcm1": true, "cmd": {"22": "5503"}, "freq": 0.25, "dbgfilter": { "from": 2026 },
   "signals": [
