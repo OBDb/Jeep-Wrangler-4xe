@@ -189,6 +189,10 @@ supported_commands_by_ecu:
   - 0131:CLR_DIST
   - 0142:VPWR
   - 0149:APP_D
+  - 7E1.7E9.0104
+  - 7E1.7E9.010C
+  - 7E1.7E9.010D
+  - 7E1.7E9.0131
   - 7E1.7E9.2204FE:W4XE_ATF_T
   - 7E1.7E9.225034:W4XE_MAIN_CYL_P
   - 7E1.7E9.225043:W4XE_ATF_T_7E1
@@ -736,8 +740,6 @@ unsupported_commands_by_ecu:
   - 7E0.7E8.22B028
   - 7E0.7E8.22B09B
   "7E1":
-  - 7E1.7E9.010D
-  - 7E1.7E9.0131
   - 7E1.7E9.210A
   - 7E1.7E9.2118
   - 7E1.7E9.2130
