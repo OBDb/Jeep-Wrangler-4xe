@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.220227
+test_cases:
+- expected_values:
+    W4XE_FLI_INPUT: 55.29412
+  response: 7E8046202278D

@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22012B
+test_cases:
+- expected_values:
+    W4XE_CAT_MODEL_T: 86
+  response: 7E80562012B0056

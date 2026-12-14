@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.220237
+test_cases:
+- expected_values:
+    W4XE_INJ_WIDTH_CYL_4: 31.257
+  response: 7E80762023700007A19

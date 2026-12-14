@@ -1,6 +1,14 @@
 command_id: 740.4C0.22A0A1|fc=1
 test_cases:
 - expected_values:
+    W4XE_TP_FL_AC: 32
+    W4XE_TP_FR_AC: 31
+    W4XE_TP_RL_AC: 31
+    W4XE_TP_RR_AC: 31
+  response: |-
+    4C0100962A0A1201F1F
+    4C0211F000EA1201F1F
+- expected_values:
     W4XE_TP_FL_AC: 36
     W4XE_TP_FR_AC: 36
     W4XE_TP_RL_AC: 36
@@ -8,14 +16,6 @@ test_cases:
   response: |-
     4C0100962A0A1242424
     4C02124000FA1242424
-- expected_values:
-    W4XE_TP_FL_AC: 39
-    W4XE_TP_FR_AC: 39
-    W4XE_TP_RL_AC: 40
-    W4XE_TP_RR_AC: 40
-  response: |-
-    4C0100962A0A1272728
-    4C02128000EA1272728
 - expected_values:
     W4XE_TP_FL_AC: 40
     W4XE_TP_FR_AC: 39
