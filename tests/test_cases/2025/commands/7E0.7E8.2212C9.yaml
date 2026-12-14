@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2212C9
+test_cases:
+- expected_values:
+    W4XE_LOW_SIDE_ECT: 16
+  response: 7E8046212C950

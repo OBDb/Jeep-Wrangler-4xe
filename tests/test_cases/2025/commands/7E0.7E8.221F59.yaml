@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.221F59
+test_cases:
+- expected_values:
+    W4XE_WASTEGATE_POS_SENS: 1.39568
+  response: 7E805621F59011E
