@@ -26,12 +26,12 @@ test_cases:
     4C02120000CA1202020
 - expected_values:
     W4XE_TP_FL_AC: 32
-    W4XE_TP_FR_AC: 33
+    W4XE_TP_FR_AC: 32
     W4XE_TP_RL_AC: 32
     W4XE_TP_RR_AC: 32
   response: |-
-    4C0100962A0A1202120
-    4C02120000FA1202120
+    4C0100962A0A1202020
+    4C02120000FA1202020
 - expected_values:
     W4XE_TP_FL_AC: 38
     W4XE_TP_FR_AC: 35
