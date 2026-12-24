@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.2201FF
 test_cases:
 - expected_values:
-    W4XE_IAT_01FF: 18
-  response: 7E8056201FF0052
+    W4XE_IAT_01FF: 15
+  response: 7E8056201FF004F
 - expected_values:
     W4XE_IAT_01FF: 62
   response: 7E8056201FF007E
